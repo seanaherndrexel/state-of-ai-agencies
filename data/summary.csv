@@ -1,0 +1,20 @@
+metric,value,group_counted,counted_on
+Listings counted (placeholders excluded),388,All listings,2026-11-06
+Self-listed agencies,99,All listings,2026-11-06
+Listings added by the directory from public websites,289,All listings,2026-11-06
+Self-listed agencies that gave a team size,88,99 self-listed agencies,2026-11-06
+One-person agencies,21,88 self-listed agencies that gave a team size,2026-11-06
+Agencies with 5 people or fewer,49,88 self-listed agencies that gave a team size,2026-11-06
+Agencies reporting more than 50 people,11,88 self-listed agencies that gave a team size,2026-11-06
+Self-listed agencies that gave a minimum hourly rate,83,99 self-listed agencies,2026-11-06
+Self-listed agencies that gave a maximum hourly rate,53,99 self-listed agencies,2026-11-06
+Median top of hourly range (USD),125,53 self-listed agencies that gave a maximum rate,2026-11-06
+Agencies that chose the highest rate option (USD 500 or more),4,53 self-listed agencies that gave a maximum rate,2026-11-06
+Self-listed agencies that state a project size,4,99 self-listed agencies,2026-11-06
+Listings in at least one service category,379,388 listings,2026-11-06
+Average service categories per listing,2.96,388 listings,2026-11-06
+Listings offering a single category,17,388 listings,2026-11-06
+Listings in the United States,320,388 listings,2026-11-06
+Listings outside the United States,68,388 listings,2026-11-06
+Countries outside the United States,23,388 listings,2026-11-06
+Different cities named,201,388 listings,2026-11-06
